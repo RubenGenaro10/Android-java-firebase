@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">GestorGen</string>
+    <string name="nombreapp">GestorGenaro</string>
+    <string name="version">version 1.0.0</string>
+    <string name="develope">RubenGenaro</string>
+    <string name="mensajeDev">Aprende con MaxCodeDev, Los cursos gratuitos mejor explicados y encuentra un forma de vivir</string>
+    <string name="volver">volver</string>
+
+    <!--Controles Generales-->
+    <string name="nuevo">Nuevo</string>
+    <string name="editar">Editar</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!--Login-->
+    <string name="login">Login de acceso</string>
+    <string name="usuario">Usuario</string>
+    <string name="clave">Clave</string>
+    <string name="olvidaste_contrasena">Olvide mi contraseña</string>
+    <string name="web">Pagina Web</string>
+    <string name="no_cuenta">No tienes cuenta, Registrate!</string>
+    <string name="ingresar">Ingresar</string>
+    <!--Registro-->
+
+    <string name="titulo_registro">Registro Usuarios</string>
+    <string name="ingrese_datos">Ingrese Datos</string>
+    <string name="nombre">Nombre</string>
+    <string name="ingrese_nombre">Nombre</string>
+    <string name="apellido">Apellido</string>
+    <string name="ingrese_apellido">Ingrese Apellido</string>
+    <string name="correo">Correo</string>
+    <string name="ingrese_correo">Ingrese Correo</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="ingrese_contrasena">Ingrese Contraseña</string>
+    <string name="registrar">Registrar</string>
+    <string name="ir_login">Ir al Login</string>
+
+    <!--Dashboard-->
+    <string name="bienvenido">Bienvenido</string>
+    <string name="nombre_usuario">Nombre Usuario</string>
+    <string name="correo_usuario">Correo Usuario</string>
+    <string name="identificador">Uid Usuario</string>
+    <string name="clientes">Clientes</string>
+    <string name="tipo_cliente">Tipo Clientes</string>
+    <string name="tareas">Tareas</string>
+    <string name="lista_tareas">Lista tareas</string>
+    <string name="favoritos">Prioridades</string>
+    <string name="mis_datos">Mis Datos</string>
+    <string name="desarrollado">Desarrollado por</string>
+    <string name="cerrar_sesion">Cerrar Sesion</string>
+
+</resources>

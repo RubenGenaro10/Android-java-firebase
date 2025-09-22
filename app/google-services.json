@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4197293169",
+    "project_id": "gestor-gen",
+    "storage_bucket": "gestor-gen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4197293169:android:3d1f4c409b1b499a1c8fd0",
+        "android_client_info": {
+          "package_name": "com.rubengenaro.gestorgen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr6vlyhtC6Hss-Oe6Zz3f3ZbXKKj8QnOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
